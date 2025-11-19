@@ -54,27 +54,27 @@ import type {
 Creating a student
 
 ```ts
-const student = await createStudent('sbutts@springfieldelementary.edu', 'Seymour Butts')
+const student = await createStudent('student@school.edu', 'Firstname Lastname')
 ```
 
 Registering a student. Takes a `student id` (string) and `course id` (number)
 ```ts
-const registration = await registerStudentForCourse('sbutts@springfieldelementary.edu', 1)
+const registration = await registerStudentForCourse('student@school.edu', 1)
 ```
 
 #### Creating an instructor
 
 ```ts
-const instructor = await createInstructor('ekrabappel@school.edu', 'Edna Krabappel')
+const instructor = await createInstructor('instructor@school.edu', 'Firstname Lastname')
 ```
 
 #### Creating a course
 
 ```ts
 const course = await createCourse({
-  instructorEmail: 'krusty@clownschool.edu',
-  title: 'Introduction to Clown Science',
-  description: 'Learn the fundamentals of Clowning Around',
+  instructorEmail: 'instructor@school.edu',
+  title: 'Course Name',
+  description: 'Description of the course',
 });
 ```
 
@@ -83,8 +83,8 @@ const course = await createCourse({
 ```ts
 const quest = await createQuest({
   courseId: 1,
-  createdBy: 'krusty@clownschool.edu',
-  title: 'How to walk in clown shoes',
+  createdBy: 'instructor@school.edu',
+  title: 'Example text defining some task to complete',
   points: 100,
   expirationDate: new Date('2025-12-31'), // optional
 })
@@ -108,13 +108,13 @@ const submission = await createSubmission({
 Students can be found by `student email` (string):
 
 ```ts
-const student = await findStudentByEmail('bart@eatmyshorts.edu')
+const student = await findStudentByEmail('student@school.edu')
 ```
 
 #### Getting student points
 
 ```ts
-const points = await getStudentPoints('bart@eatmyshorts.edu')
+const points = await getStudentPoints('student@school.edu')
 ```
 
 #### Getting Instructors
@@ -122,7 +122,7 @@ const points = await getStudentPoints('bart@eatmyshorts.edu')
 Instructors can be found by `instructor email` (string):
 
 ```ts
-const instructor = await findInstructorByEmail('ekrabappel@springfieldelementary.edu')
+const instructor = await findInstructorByEmail('instructor@school.edu')
 ```
 
 #### Getting courses
@@ -134,11 +134,11 @@ const course = await getCourseById(1)
 ```
 
 ```ts
-const courses = await getCoursesByInstructor('krusty@clownschool.edu')
+const courses = await getCoursesByInstructor('instructor@school.edu')
 ```
 
 ```ts
-const myCourses = await getStudentCourses('bart@eatmyshorts.edu')
+const myCourses = await getStudentCourses('student@school.edu')
 ```
 
 #### Getting Students in a Course
@@ -154,7 +154,7 @@ const students = await getStudentsInCourse(1)
 A student can get all outstanding quests by providing `student email` (string) and `course id` (number):
 
 ```ts
-const availableQuests = await getQuestsForStudent('bart@eatmyshorts.edu', 1)
+const availableQuests = await getQuestsForStudent('student@school.edu', 1)
 ```
 
 #### Getting quests
@@ -186,7 +186,7 @@ The instructor needs to first call `getPendingSubmissions()`
 ```ts
 const result = await verifySubmission(
   submission.id,
-  'ekrabappel@springfieldelementary.edu',
+  'instructor@school.edu',
   true // 'approves' submission
 )
 ```
