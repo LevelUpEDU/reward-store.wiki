@@ -130,7 +130,7 @@ const instructor = await findInstructorByEmail('instructor@school.edu')
 
 #### Getting courses
 
-Courses can be retrieved by `course id` (number), for an instructor using `instructor email` (string) or for a student by `student email` (string).
+Basic course retrieval can be done by giving `course id` (number), for an instructor using `instructor email` (string) or for a student by `student email` (string).
 
 ```ts
 const course = await getCourseById(1)
@@ -143,6 +143,22 @@ const courses = await getCoursesByInstructor('instructor@school.edu')
 ```ts
 const myCourses = await getStudentCourses('student@school.edu')
 ```
+
+More specific queries also exist. 
+
+By providing the courseCode String, a course can be retrieved by course code:
+
+```ts
+const course = await getCourseByCode('123456')
+```
+
+
+Finding all students who have a course with a specific instructor can be done with `getStudentCoursesWithInstructor()`:
+
+```ts
+const myCourses = await getStudentCoursesWithInstructor('student@school.edu')
+```
+
 
 #### Getting Students in a Course
 
