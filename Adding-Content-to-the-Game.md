@@ -1,5 +1,21 @@
-# Adding Interactable Objects To Your Scene
+# Adding Collisions in Tiled
 
+In order to designate places in your maps that users can't walk over, you can add a specific layer to your Tiled map and LevelUpEDU will handle the rest.
+1. Right click in the Layers window, select `New` and `Object Layer`
+2. Double click the new layer to change its name to `Collisions` (case-sensitive)
+<img width="415" height="511" alt="collisions" src="https://github.com/user-attachments/assets/1402c6d8-8a65-4eae-b70e-9d7787340ce8" />
+
+3. With the Collisions layer selected, choose the Rectangle tool from the toolbar (or press `r`)
+<img width="688" height="59" alt="rectangle" src="https://github.com/user-attachments/assets/ed24a5c7-11db-4f16-90cf-bfae272cf6d8" />
+
+4. Draw the shape over the area you want a collision. Give it the name "collisions" right away, as objects are indecipherable from each other.
+<img width="1078" height="218" alt="collisions2" src="https://github.com/user-attachments/assets/6cd6641e-498f-4cc0-9019-f519572ae3f7" />
+
+**Note**: To select and move around objects, use the Select Objects tool (or press 's')
+<img width="631" height="46" alt="selectobjects" src="https://github.com/user-attachments/assets/14b2f656-1e26-4ab8-b0b5-5e2afeea6065" />
+
+
+# Adding Interactable Objects To Your Scene
 
 Adding an object to the map with an interaction attached to it can be done without code (outside of coding the interaction itself). This allows basic elements such as a label for the player, a subtle animation, and collision detection to be handled for you.
 
