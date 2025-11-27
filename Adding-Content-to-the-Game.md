@@ -44,3 +44,14 @@ Custom Classes allow fields to automatically be attached to objects in the layer
 <img width="517" height="399" alt="customclasses" src="https://github.com/user-attachments/assets/1960b294-4b7e-4cf6-bc40-32edb103fc8a" />
 
 For more information, check out the [Tiled Documentation](https://doc.mapeditor.org/en/stable/manual/custom-properties/#custom-classes)
+
+# Exporting Your Map
+
+Once you're ready to bring your completed map into the game, you can export it from Tiled as follows:
+
+1. Choose `File` -> `Export As`
+2. Navigate to `src/data/maps/`
+3. Save your file as `{sceneName}.json`
+
+**Note**: Even if JSON doesn't show up as an export option, manually typing the file extension should work.
+
