@@ -13,4 +13,6 @@
     4. Create a file with the code to run on interaction in `src/interactions/{name}.ts`
     5. "Register" the interaction by importing it in `src/interactions/index.ts`
 
-* Custom Classes allow fields to automatically be attached to objects in the layer. This is done through the `propertytypes.json` file inside of `Tiled Projects/`
+## Custom Classes
+
+Custom Classes allow fields to automatically be attached to objects in the layer. This is done through the `propertytypes.json` file inside of `Tiled Projects/`
